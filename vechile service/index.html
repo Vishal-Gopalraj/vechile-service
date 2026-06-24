@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehicle Service Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Vehicle Service Management System</h1>
+</header>
+
+<div class="container">
+
+    <!-- Customer Registration -->
+    <section class="card">
+        <h2>Customer Registration</h2>
+        <input type="text" id="customerName" placeholder="Customer Name">
+        <input type="email" id="customerEmail" placeholder="Email">
+        <button onclick="registerCustomer()">Register</button>
+    </section>
+
+    <!-- Add Vehicle -->
+    <section class="card">
+        <h2>Add Vehicle Details</h2>
+        <input type="text" id="vehicleNumber" placeholder="Vehicle Number">
+        <input type="text" id="vehicleModel" placeholder="Vehicle Model">
+        <button onclick="addVehicle()">Add Vehicle</button>
+    </section>
+
+    <!-- Book Appointment -->
+    <section class="card">
+        <h2>Book Service Appointment</h2>
+        <input type="date" id="serviceDate">
+        <button onclick="bookAppointment()">Book Appointment</button>
+    </section>
+
+    <!-- Service Status -->
+    <section class="card">
+        <h2>Service Status Tracking</h2>
+        <button onclick="showStatus()">View Status</button>
+        <p id="status"></p>
+    </section>
+
+    <!-- Service History -->
+    <section class="card">
+        <h2>Service History</h2>
+        <button onclick="viewHistory()">View History</button>
+        <ul id="historyList"></ul>
+    </section>
+
+    <!-- Admin Dashboard -->
+    <section class="card">
+        <h2>Admin Dashboard</h2>
+        <button onclick="updateStatus('Pending')">Pending</button>
+        <button onclick="updateStatus('In Service')">In Service</button>
+        <button onclick="updateStatus('Completed')">Completed</button>
+    </section>
+
+    <!-- Reports -->
+    <section class="card">
+        <h2>Generate Service Report</h2>
+        <button onclick="generateReport()">Generate Report</button>
+        <div id="report"></div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
